@@ -47,9 +47,9 @@ NDJAMBA_ANDUNE_DERRICK_LAB01/
 | Cartes réseau VirtualBox (NAT + réseau privé hôte) | Terminé |
 | Pilote ODBC Driver 18 et pyodbc | Terminé |
 | Adresse fixe 192.168.56.10 sur enp0s8 (netplan) | À corriger |
-| SQL Server : port 1433, authentification mixte, pare-feu | À faire |
-| Base UPL_DWH et login upl_etl | À faire (script prêt dans SQL/) |
-| Tests `nc -zv 192.168.56.1 1433` et `python Scripts/test_sqlserver.py` | À faire |
+| SQL Server : port 1433, authentification mixte, pare-feu  
+| Base UPL_DWH et login upl_etl  (script prêt dans SQL/) |
+| Tests `nc -zv 192.168.56.1 1433` et `python Scripts/test_sqlserver.py`
 
 ## Utilisation
 
